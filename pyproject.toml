@@ -1,0 +1,15 @@
+[project]
+name = "pulse"
+version = "0.0.0"
+description = "API uptime and performance monitoring platform"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Will Oliveira" }]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
